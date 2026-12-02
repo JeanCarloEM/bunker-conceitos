@@ -3,7 +3,7 @@
 ### Residência Subterrânea Autônoma, Multirriscos e de Alta Resiliência
 
 **Código do documento:** RCF-BUNKER-7P-30D  
-**Revisão:** 1.2 — consolidação normativa da revisão 1.1  
+**Revisão:** 1.3 — revisão focal das salvaguardas defensivas de última instância sobre a consolidação 1.2  
 **Data:** 02 de dezembro de 2026  
 **Situação:** Diretriz conceitual obrigatória para estudos preliminares, anteprojeto, projeto executivo, contratação, construção, comissionamento e operação  
 **Capacidade nominal:** 7 pessoas  
@@ -50,13 +50,17 @@ O objetivo é maximizar a proteção da vida e a resiliência multirriscos, não
 
 ### 0.4 Segurança exclusivamente defensiva e proteção da vida
 
-A segurança física DEVE priorizar detecção, dissuasão, afastamento, atraso, compartimentação, refúgio, comunicação e evacuação. A última instância DEVE consistir em proteção não lesiva dos ocupantes, isolamento seguro, solicitação de socorro e evacuação, sem mecanismos destinados a ferir ou incapacitar pessoas. É PROIBIDO comprometer ocupantes, visitantes, manutenção, resgate ou terceiros mediante dispositivos ofensivos ou armadilhas, inclusive quando denominados não letais.
+A segurança física DEVE priorizar detecção, dissuasão, afastamento, atraso, compartimentação, refúgio, comunicação e evacuação. O projeto DEVE normatizar e compatibilizar uma resposta defensiva de última instância contra intrusão iminente que ameace a vida ou a integridade física dos ocupantes, conforme §12.6, sem substituir as salvaguardas passivas, o isolamento seguro, a solicitação de socorro ou a evacuação.
+
+A avaliação de recursos defensivos de caráter temporariamente incapacitivo, pretendidos como não letais, é obrigatória no âmbito jurídico, sanitário e de segurança profissional; sua eventual admissibilidade NÃO equivale a obrigação de instalação, autorização de emprego ou garantia de ausência de lesão ou morte. É PROIBIDA a incorporação de armadilhas, dispositivos de agressão automática, indiscriminada ou destinados a ferir pessoas, bem como qualquer solução que comprometa ocupantes, visitantes, manutenção, resgate ou terceiros.
 
 ### 0.5 Evidências disponíveis e limites desta revisão
 
 A revisão 1.2 utiliza como base a íntegra do RCF 1.1 e as referências públicas indicadas em §21. Não foram disponibilizados terreno definido, levantamentos, sondagens, projetos, orçamento, perfil clínico dos ocupantes, cálculos, ensaios ou documentação de implantação. Portanto, a compatibilidade avaliada é conceitual; a viabilidade física, econômica, legal e operacional continua pendente. Não houve auditoria de obra nem acesso integral às normas técnicas comerciais.
 
-**Alteração material explicitada:** as disposições anteriores que exigiam dispositivos lesivos ou incapacitantes, inclusive automáticos, em §§0.4, 12.2 e 18 não foram preservadas como exigências operacionais. Foram substituídas por salvaguardas defensivas não lesivas de última instância, preservando a finalidade de proteção da vida, dissuasão, atraso da intrusão e refúgio. Esta alteração não constitui alegação de preservação literal de 100% das prescrições originais. Os demais parâmetros foram mantidos ou qualificados segundo a intenção, a aplicabilidade e as evidências disponíveis. Decisões interpretativas desta consolidação: distinção entre missão de 30 dias e estoque mínimo de 35 dias; suporte à vida superior à duração do estoque alimentar; cobertura de 3 m como mínimo (com a exceção original); saneamento anual restrito à sua função; valores preliminares sujeitos a cálculo; equivalência funcional comprovada em lugar de imposições tecnológicas; prioridade da evacuação sobre segurança patrimonial. Essas interpretações não substituem validação do proprietário e dos responsáveis técnicos.
+**Histórico da alteração material na revisão 1.2:** as disposições anteriores que exigiam dispositivos lesivos ou incapacitantes, inclusive automáticos, em §§0.4, 12.2 e 18 não foram preservadas como exigências operacionais. Foram substituídas por salvaguardas defensivas não lesivas de última instância, preservando a finalidade de proteção da vida, dissuasão, atraso da intrusão e refúgio. Esta alteração não constitui alegação de preservação literal de 100% das prescrições originais. Os demais parâmetros foram mantidos ou qualificados segundo a intenção, a aplicabilidade e as evidências disponíveis. Decisões interpretativas desta consolidação: distinção entre missão de 30 dias e estoque mínimo de 35 dias; suporte à vida superior à duração do estoque alimentar; cobertura de 3 m como mínimo (com a exceção original); saneamento anual restrito à sua função; valores preliminares sujeitos a cálculo; equivalência funcional comprovada em lugar de imposições tecnológicas; prioridade da evacuação sobre segurança patrimonial. Essas interpretações não substituem validação do proprietário e dos responsáveis técnicos.
+
+**Escopo da revisão 1.3:** preserva-se a consolidação 1.2, com revisão focal de §§0.4, 0.5, 12.1, 12.2, inclusão de §12.6 e compatibilização de documentação, ensaios, critérios impeditivos e matriz de desempenho (§§13–15, 17–20). A avaliação de recursos defensivos de caráter temporariamente incapacitivo passa a integrar obrigatoriamente o planejamento de última instância, sem prescrever dispositivos, métodos de incapacitação, instalação ou emprego e sem restabelecer mecanismos automáticos de agressão. A admissibilidade jurídica, sanitária e técnica de recursos concretos permanece PENDENTE; não houve nova validação legal ou acesso a evidências adicionais do empreendimento.
 
 ---
 
@@ -770,11 +774,12 @@ A segurança será composta por:
 5. transição controlada;
 6. núcleo protegido;
 7. refúgio interno;
-8. saída alternativa igualmente protegida.
+8. saída alternativa igualmente protegida;
+9. resposta defensiva de última instância, subordinada às demais camadas e à proteção da vida (§12.6).
 
 ### 12.2 Perímetro
 
-Poderão ser usados muros, cercas, iluminação setorizada, câmeras visíveis e térmicas, sensores de abertura, vibração e movimento, interfone, portões manuais ou elétricos, registro local e barreiras físicas não lesivas para controle de acesso e circulação de veículos. As soluções DEVEM respeitar legislação, segurança de terceiros, acessibilidade e resgate. A salvaguarda de última instância DEVE atender a §0.4; não se admite mecanismo destinado a ferir ou incapacitar pessoas.
+Poderão ser usados muros, cercas, iluminação setorizada, câmeras visíveis e térmicas, sensores de abertura, vibração e movimento, interfone, portões manuais ou elétricos, registro local e barreiras físicas não lesivas para controle de acesso e circulação de veículos. As soluções DEVEM respeitar legislação, segurança de terceiros, acessibilidade e resgate. As salvaguardas de última instância DEVEM atender a §§0.4 e 12.6; não se admite mecanismo destinado a ferir pessoas, armadilha ou agressão automática ou indiscriminada.
 
 ### 12.3 Acessos
 
@@ -812,6 +817,21 @@ O sistema DEVE funcionar localmente sem internet e sem nuvem, preservando comuni
 
 A comunicação DEVE distinguir a comunicação interna, que permanece disponível em modo degradado e não elétrico por procedimento seguro, da comunicação externa, que exige meios independentes quando viáveis e não pode ser garantida sem infraestrutura, propagação ou energia. A Base de Projeto DEVE prever contingência, proteção de dados e procedimento de solicitação de socorro; nenhuma função vital pode depender de contato externo.
 
+### 12.6 Salvaguardas defensivas de última instância
+
+O projeto DEVE conter protocolo específico e integrado de proteção da vida diante de intrusão iminente, inclusive quando as demais camadas defensivas se revelem insuficientes. O protocolo DEVE contemplar a avaliação profissional de alternativas não letais de caráter temporariamente incapacitivo, sem presumir sua segurança, legalidade ou viabilidade em ambiente subterrâneo.
+
+Requisitos cumulativos:
+
+- finalidade exclusivamente defensiva e de proteção de pessoas, vedadas retaliação, punição e proteção meramente patrimonial como justificativas de medidas incapacitivas;
+- prioridade à prevenção, ao isolamento seguro, à retirada de pessoas expostas, à comunicação e à assistência de emergência; proteção e evacuação não podem depender de intervenção contra o intruso;
+- submissão de qualquer alternativa de caráter incapacitivo a parecer jurídico específico, avaliação de riscos sanitários e de segurança por profissionais competentes e revisão independente, com registro expresso de admissibilidade ou rejeição, riscos residuais e responsabilidades;
+- respeito aos limites de necessidade, proporcionalidade e proteção de terceiros, com responsabilidade humana e vedação de agressão automática, armadilhas ou atuação indiscriminada;
+- preservação integral do suporte à vida, ventilação, qualidade do ar e da água, prevenção e combate a incêndio, livre evacuação, acessibilidade e acesso de resgate, inclusive em falhas de energia, automação e comunicação;
+- protocolo de primeiros socorros, assistência médica, comunicação de incidentes, revisão pós-evento e treinamento exclusivamente seguro, sem exposição real a mecanismos ou agentes incapacitivos.
+
+**Critério de admissibilidade:** a denominação “não letal” NÃO constitui prova de segurança. Nenhuma alternativa poderá ser considerada aprovada por mera previsão neste RCF. A conclusão fundamentada pela inadmissibilidade de alternativas incapacitivas NÃO dispensa a resposta defensiva de última instância: esta DEVE permanecer plenamente atendida por meios de proteção, isolamento, refúgio, comunicação e evacuação não lesivos. A ausência de avaliação documentada ou de resposta defensiva segura constitui não conformidade impeditiva (§18).
+
 ---
 
 ## 13. Simulação, treinamento e uso esportivo
@@ -833,7 +853,7 @@ São admitidos:
 - realidade virtual ou aumentada;
 - airsoft de baixa energia somente mediante plano específico, proteção temporária e contenção integral.
 
-Paintball dentro das áreas residenciais NÃO é recomendado devido à tinta, umidade, escorregamento e contaminação. Gás lacrimogêneo, spray irritante, munição de borracha e outros incapacitantes reais NÃO serão usados em ambiente subterrâneo ou integrado ao sistema de ventilação.
+Paintball dentro das áreas residenciais NÃO é recomendado devido à tinta, umidade, escorregamento e contaminação. Gás lacrimogêneo, spray irritante, munição de borracha e outros incapacitantes reais NÃO serão usados em ambiente subterrâneo ou integrado ao sistema de ventilação. A avaliação e o treinamento relativos à resposta de última instância (§12.6) NÃO autorizam exposição real a agentes ou mecanismos incapacitivos; DEVEM utilizar simulação segura.
 
 ### 13.3 Reversibilidade
 
@@ -879,7 +899,7 @@ DEVEM ser entregues:
 - lista de peças sobressalentes;
 - diagramas de emergência impressos;
 - plano de treinamento;
-- documentação de segurança com acesso controlado.
+- documentação de segurança com acesso controlado, incluindo protocolo de última instância, avaliação de admissibilidade, pareceres, compatibilização, riscos residuais, responsabilidades e registros de treinamento e incidentes (§12.6).
 
 ---
 
@@ -896,6 +916,7 @@ O empreendimento DEVE contar com:
 - engenheiro eletricista;
 - especialista em incêndio e fumaça;
 - especialista em segurança física e eletrônica;
+- profissionais competentes em avaliação jurídica, sanitária e de riscos da resposta defensiva de última instância, conforme §12.6;
 - profissional de qualidade da água;
 - profissional de higiene ocupacional/qualidade do ar;
 - coordenador de compatibilização multidisciplinar, inclusive BIM quando adotado;
@@ -1011,7 +1032,7 @@ DEVEM ser demonstrados, com toda alimentação elétrica dos sistemas em teste d
 - transporte de ferido;
 - teste de comunicação;
 - exercício de incêndio e fumaça sem agente tóxico;
-- avaliação defensiva controlada por equipe habilitada, sem armas, sem agentes perigosos e sem comprometer suporte à vida real; verificar resistência funcional dos controles de acesso, proteção das interfaces externas, alarmes, prioridade de evacuação e salvaguardas não lesivas de última instância.
+- avaliação defensiva controlada por equipe habilitada, sem armas, sem agentes perigosos e sem comprometer suporte à vida real; verificar resistência funcional dos controles de acesso, proteção das interfaces externas, alarmes, prioridade de evacuação e salvaguardas de última instância (§12.6), mediante simulação segura; verificar também a documentação de admissibilidade, responsabilidades, comunicação e assistência de emergência, sem ensaio de incapacitação de pessoas.
 
 ### 17.6 Teste de missão
 
@@ -1050,7 +1071,7 @@ O Bunker NÃO poderá ser entregue para uso ou ocupado ordinariamente se houver 
 - alegação de desempenho não sustentada por cálculo ou ensaio;
 - contêiner enterrado suportando solo sem sistema resistente especificamente projetado e comprovado (§4.5);
 - EPS usado como substituto de estrutura, impermeabilização ou proteção contra fogo;
-- ausência de salvaguardas defensivas não lesivas de última instância, ou presença de mecanismos destinados a ferir ou incapacitar pessoas (§0.4 e §12.2);
+- ausência de resposta defensiva segura de última instância ou de avaliação documentada de alternativas não letais de caráter temporariamente incapacitivo; presença de armadilhas, mecanismos destinados a ferir pessoas, agressão automática ou indiscriminada, ou adoção de recurso não validado (§§0.4, 12.2 e 12.6);
 - metodologia, material ou fornecedor imposto sem comparação de desempenho e custo de ciclo de vida;
 - dependência exclusiva de eletricidade para ar, água, saneamento, saída ou temperatura de sobrevivência;
 - ausência de iluminação natural protegida;
@@ -1076,6 +1097,7 @@ O Bunker NÃO poderá ser entregue para uso ou ocupado ordinariamente se houver 
 | Incêndio na cozinha ou baterias | Compartimentação retém fogo e fumaça, permitindo refúgio ou evacuação |
 | Terremoto de projeto | Sem colapso, aprisionamento ou perda simultânea dos sistemas vitais |
 | Intrusão na casa cotidiana | Núcleo permanece isolado, monitorado e evacuável |
+| Intrusão iminente com ameaça à vida | Resposta defensiva de última instância documentada e compatibilizada; proteção dos ocupantes, preservação do suporte à vida e da evacuação, assistência de emergência e avaliação de admissibilidade conforme §12.6 |
 | Contaminação de um reservatório | Segundo reservatório e reserva móvel permanecem disponíveis |
 | Doença de um ocupante | Quarto-enfermaria e um banheiro podem ser isolados |
 | Perda de internet | Controles, gravação e comunicação local continuam funcionando |
@@ -1120,7 +1142,7 @@ A configuração abaixo consolida os parâmetros centrais e referências de estu
 - treinamento integrado, reversível e subordinado à segurança de vida;
 - comissionamento independente e testes de missão;
 - baixa exposição visual, proteção civil multirriscos e mitigação de PEM, com limites comprovados;
-- salvaguarda defensiva não lesiva de última instância e prioridade de evacuação.
+- resposta defensiva de última instância obrigatória, com avaliação documentada de alternativas de caráter temporariamente incapacitivo pretendidas como não letais, condicionada aos limites e critérios de §§0.4 e 12.6; prioridade absoluta da proteção da vida e evacuação.
 
 ---
 
